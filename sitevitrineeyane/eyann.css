@@ -1,12 +1,4 @@
-/* ===================================================================
-   N'ZASSA — Design tokens
-   Palette : ébène #1A1410, ivoire #F5EDE1, or brossé #B8863C,
-    terracotta #A24E2E, vert forêt #253A2C, crème #EFE6D8
-   Display : Fraunces (serif chaleureux, chic sans être générique)
-   Corps   : Work Sans (géométrique, net)
-   Signature : motif triangulaire inspiré des tissus wax, utilisé
-    comme séparateur au lieu d'un simple trait.
-=================================================================== */
+
 
 :root{
   --ebony:#1A1410;
@@ -187,6 +179,48 @@ img{ max-width:100%; display:block; }
 .image-placeholder.dish{ min-height:170px; margin-bottom:1rem; }
 .image-placeholder.tall{ min-height:340px; }
 .image-placeholder.small{ min-height:150px; max-width:220px; margin-top:-3rem; margin-left:auto; box-shadow:0 12px 30px rgba(0,0,0,0.15); }
+
+.imgtall{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* ---------- Image utilities: responsive and cover behavior ---------- */
+.hero-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:4px;
+  display:block;
+}
+.story-visual .tall img,
+.story-visual .story-main{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:4px;
+  display:block;
+}
+.image-placeholder.small img,
+.image-placeholder.small .story-small{
+  width:100%;
+  height:auto;
+  object-fit:cover;
+  display:block;
+}
+.story-badge img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  display:block;
+}
+
+
 
 /* ---------- Story ---------- */
 .story{
